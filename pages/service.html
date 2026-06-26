@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feroxo — Service</title>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+<div class="page inner-page ">
+  <section class="inner-top">
+    
+<header class="site-header inner-site-header" data-site-header>
+  <a class="site-header__logo" href="../index.html" aria-label="Feroxo homepage">
+    <img src="../assets/logo/feroxo-logo.svg" alt="Feroxo" />
+  </a>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a class="site-nav__link" href="../pages/about.html" data-i18n="nav.about">About Us</a>
+    <a class="site-nav__link" href="../pages/products.html" data-i18n="nav.products">Products</a>
+    <a class="site-nav__link is-current" href="../pages/service.html" data-i18n="nav.service">Service</a>
+    <a class="site-nav__link" href="../pages/resources.html" data-i18n="nav.resources">Resources</a>
+    <a class="site-nav__link" href="../pages/contact.html" data-i18n="nav.contact">Contact</a>
+  </nav>
+  <div class="site-header__actions">
+    <div class="language" data-language>
+      <button class="language__button" type="button" data-language-button aria-label="Choose language">
+        <img src="../assets/icons/language-globe.svg" alt="" />
+      </button>
+      <div class="language__menu" aria-label="Language menu"><button data-lang-option="en" type="button"><img class="language__flag" src="../assets/icons/flag-uk.svg" alt="United Kingdom flag"/><span>English</span></button><button data-lang-option="cz" type="button"><img class="language__flag" src="../assets/icons/flag-cz.svg" alt="Czech Republic flag"/><span>Czech</span></button></div>
+    </div>
+    <button class="request-button" type="button" data-open-request data-i18n="request.button">Make Request</button>
+  </div>
+</header>
+    <div class="inner-top__title"><h1 data-i18n="page.service.title">Service</h1></div>
+  </section>
+  
+<main class="inner-content placeholder-page">
+  <div class="breadcrumb"><a href="../index.html">⌂</a><span>/</span><span data-i18n="page.service.title">Service</span></div>
+  <section class="placeholder-card"><p class="under-development__eyebrow">Feroxo</p><h2 data-i18n="page.service.title">Service</h2><p data-i18n="page.dev.text">This page is in development now. The header is already connected, and we will fill this section step by step.</p><a class="back-link" href="../index.html" data-i18n="page.back">Back Home</a></section>
+</main>
+  
+<footer aria-label="Feroxo footer" class="site-footer inner-footer">
+  <div class="site-footer__brand">
+    <a aria-label="Feroxo homepage" class="site-footer__logo" href="../index.html"><img alt="Feroxo" src="../assets/footer/feroxo-footer-logo.svg"/></a>
+    <p data-i18n-html="footer.tagline">Premium Japanese industrial<br/>equipment for the European market</p>
+    <div aria-label="Social links" class="site-footer__socials"><button type="button"></button><button type="button"></button><button type="button"></button><button type="button"></button></div>
+  </div>
+  <nav aria-label="Footer navigation" class="site-footer__nav">
+    <div class="site-footer__column"><h3 data-i18n="footer.col1.title">Company</h3><a href="../pages/about.html" data-i18n="footer.link.about">About Us</a><a href="../pages/contact.html" data-i18n="footer.link.contact">Contact</a><a href="../pages/resources.html" data-i18n="footer.link.news">Resources</a><a href="../pages/resources.html">Resources</a><a href="../pages/privacy-policy.html" data-i18n="footer.link.privacy">Privacy Policy</a></div>
+    <div class="site-footer__column"><h3 data-i18n="footer.col2.title">Equipment</h3><a href="../pages/products.html" data-i18n="footer.link.products">Products</a><a href="../pages/equipment.html" data-i18n="page.equipment.title">Equipment</a><a href="../pages/categories/diesel-welders.html" data-i18n="cat.dieselWelders">Diesel Welders</a><a href="../pages/categories/diesel-generators.html" data-i18n="cat.dieselGenerators">Diesel Generators</a><a href="../pages/categories/welder-generators.html" data-i18n="cat.welderGenerators">Welder Generators</a></div>
+    <div class="site-footer__column"><h3 data-i18n="footer.col3.title">Support</h3><a href="../pages/service.html" data-i18n="footer.link.service">Service</a><a href="../pages/contact.html" data-i18n="footer.link.contact">Contact</a><a href="../pages/equipment.html" data-i18n="product.add">Add to Request</a><a href="../pages/resources.html" data-i18n="footer.link.news">Resources</a><a href="../pages/terms.html" data-i18n="footer.link.terms">Terms</a></div>
+  </nav>
+  <p class="site-footer__copy" data-i18n="footer.copy">© 2026 Feroxo Welding S.R.O. All Rights Reserved</p>
+</footer>
+</div>
+
+<div class="modal" data-modal="request" aria-hidden="true">
+  <div class="modal__backdrop" data-close-request></div>
+  <div class="modal__box" role="dialog" aria-modal="true" aria-labelledby="request-title">
+    <button class="modal__close" type="button" data-close-request aria-label="Close" data-i18n-aria-label="request.close">×</button>
+    <h2 id="request-title" data-i18n="request.title">Make Request</h2>
+    <p data-i18n="request.text">Send us a short request and we will contact you with the right Feroxo equipment option.</p>
+    <form class="request-form" data-request-form action="../send-request.php" method="post" enctype="text/plain" novalidate>
+      <div class="request-form__grid">
+        <input type="text" name="name" placeholder="Name" data-i18n-placeholder="request.placeholder.name" required />
+        <input type="text" name="company" placeholder="Company" data-i18n-placeholder="request.placeholder.company" />
+        <input type="email" name="email" placeholder="Email" data-i18n-placeholder="request.placeholder.email" required />
+        <input type="tel" name="phone" placeholder="Phone" data-i18n-placeholder="request.placeholder.phone" />
+        <input type="text" name="equipment" placeholder="Equipment / product" data-i18n-placeholder="request.placeholder.equipment" />
+      </div>
+      <textarea name="message" placeholder="Message" data-i18n-placeholder="request.placeholder.message"></textarea>
+      <label class="request-form__file"><span data-i18n="request.file">Attach file (optional)</span><input type="file" name="attachment" /></label>
+      <label class="request-form__privacy"><input type="checkbox" name="privacy" required /><span data-i18n="request.privacy">By submitting this form you agree to our Privacy Policy. We never share data with third parties.</span></label>
+      <button type="submit" data-i18n="request.send">Send Request</button>
+      <p class="request-form__note" data-i18n="request.note">The message is prepared for info@feroxo.cz.</p>
+    </form>
+  </div>
+</div>
+<div class="image-lightbox" data-image-lightbox aria-hidden="true"><button type="button" class="image-lightbox__close" data-lightbox-close>×</button><img alt="" data-lightbox-image></div>
+<script src="../js/main.js"></script>
+</body>
+</html>
